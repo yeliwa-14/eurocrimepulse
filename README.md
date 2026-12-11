@@ -22,10 +22,3 @@ Continuous Generator → Kafka → Spark Structured Streaming → HDFS Bronze/Si
 - `scripts/` — project start/stop helpers
 
 Production runtime is Docker/Linux. See `FINAL_RUNBOOK.md'.
-
-## Contributors
-
-- [yeliwa-14](https://github.com/yeliwa-14)
-- [Salma (salmaehabtantawyy)](https://github.com/salmaehabtantawyy)
-
-
